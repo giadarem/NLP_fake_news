@@ -1,0 +1,4 @@
+Confronto,Diff. media F1,t corretto,p-value,p-value (Holm)
+Solo TF-IDF (estesa) - Solo TF-IDF,-0.000662,-0.384039,0.720492,0.98583
+TF-IDF + conteggi - Solo TF-IDF,-0.002087,-5.819346,0.004342,0.013025
+TF-IDF + entità come token - Solo TF-IDF,-0.002525,-0.753793,0.492915,0.98583

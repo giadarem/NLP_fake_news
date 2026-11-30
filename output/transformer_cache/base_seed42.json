@@ -1,0 +1,22 @@
+{
+  "config": {
+    "model": "distilbert-base-uncased",
+    "source_version": "base",
+    "seed": 42,
+    "n_articles": 2000,
+    "max_len": 256,
+    "epochs": 2,
+    "batch_size": 16,
+    "learning_rate": 2e-05,
+    "n_train": 1600,
+    "n_test": 400
+  },
+  "train_time": 1580.7640244000067,
+  "predict_time": 45.208627499989234,
+  "epoch_losses": [
+    0.24491465396247805,
+    0.00897350953426212
+  ],
+  "truncated_share": 0.7775,
+  "device": "cpu"
+}

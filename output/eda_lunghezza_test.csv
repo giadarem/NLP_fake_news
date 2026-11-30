@@ -1,0 +1,3 @@
+variabile,mediana True,mediana Fake,media True,media Fake,Cliff's delta (Fake vs True),p-value (Mann-Whitney)
+title_word_count,10.0,14.0,9.954475,14.732805,0.747368,0.0
+text_word_count,359.0,369.0,385.658106,434.865433,0.068345,0.0

@@ -1,0 +1,4 @@
+Modello,F1 (out-of-fold),IC 95% basso,IC 95% alto
+ComplementNB,0.94731,0.94485,0.94952
+Logistic Regression,0.98666,0.98546,0.98787
+Linear SVM,0.99182,0.99091,0.99275

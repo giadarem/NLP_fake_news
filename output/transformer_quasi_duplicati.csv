@@ -1,0 +1,3 @@
+Versione fonte,Seed,Similarità massima mediana,Articoli con similarità ≥ 0.9,Quota (%),TF-IDF + Linear SVM: errori (quasi-duplicati),TF-IDF + Linear SVM: errori (altri),DistilBERT: errori (quasi-duplicati),DistilBERT: errori (altri)
+base,42,0.2646,0,0.0,0,4,0,0
+strong,42,0.2668,0,0.0,0,6,0,3

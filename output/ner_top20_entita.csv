@@ -1,0 +1,21 @@
+entità,categoria prevalente,articoli,quota degli articoli (%)
+United States,GPE,2572,51.44
+Donald Trump,PERSON,2522,50.44
+Republican,NORP,1542,30.84
+Barack Obama,PERSON,1013,20.26
+White House,ORG,902,18.04
+Democrat,NORP,815,16.3
+American,NORP,758,15.16
+Hillary Clinton,PERSON,739,14.78
+Democratic,NORP,689,13.78
+Washington,GPE,629,12.58
+Russia,GPE,576,11.52
+Americans,NORP,572,11.44
+Congress,ORG,572,11.44
+Senate,ORG,520,10.4
+Clinton,PERSON,485,9.7
+Russian,NORP,474,9.48
+Twitter,PERSON,442,8.84
+New York,GPE,384,7.68
+House,ORG,347,6.94
+Muslim,NORP,312,6.24

@@ -1,0 +1,4 @@
+Variabile,Mediana True,Mediana Fake,Cliff's delta (Fake vs True),p-value (Mann-Whitney)
+entity_count,41.0,35.0,-0.123388,0.0
+density_per_100_words,12.648221,9.485095,-0.508672,0.0
+different_types,7.0,7.0,-0.048671,0.002699

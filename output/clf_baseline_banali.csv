@@ -1,0 +1,4 @@
+,Accuracy,Precision,Recall,F1,MCC
+Maggioranza (classe più frequente),0.5483,0.0,0.0,0.0,0.0
+Regola: subject tipico delle True News,1.0,1.0,1.0,1.0,1.0
+"Regola: ""(Reuters)"" nel testo → True News",0.99547,0.99047,0.9996,0.99501,0.9909

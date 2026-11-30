@@ -1,0 +1,14 @@
+versione,seed,row_id,classe reale,subject,titolo,sbagliato da,margine SVM,P(Fake) DistilBERT,similarità max con training
+base,42,34153,Fake News,politics,TRUMP TO MAKE HUGE ECONOMIC SPEECH In A City Ruined By Decades Of Dem Corruption…Oh The Irony!,solo Linear SVM,-0.2287,0.9967,0.2561
+base,42,35387,Fake News,politics,OBAMA’S OPEN BORDERS Crisis Just Got Real…WHO Warns Of “EXPLOSIVE SPREAD” Of Dangerous Virus [VIDEO],solo Linear SVM,-0.0954,0.9965,0.555
+base,42,9865,True News,politicsNews,Obamas donated less to charities in 2015 as income slipped,solo Linear SVM,0.1845,0.0023,0.1992
+base,42,36472,Fake News,politics,FOOT-SOLDIERS IN OBAMA’S WAR AGAINST COPS ARRESTED: Plan To Use Rocket Launcher Thwarted,solo Linear SVM,-0.0993,0.9965,0.2377
+strong,42,29295,Fake News,News,What Ted Cruz Said In Church Sounds Like Sharia Law For America (VIDEO),solo DistilBERT,0.2385,0.0678,0.254
+strong,42,814,True News,politicsNews,Ex-Democratic leader who mulled dropping Clinton spurns critics,solo Linear SVM,0.0069,0.0043,0.2311
+strong,42,34153,Fake News,politics,TRUMP TO MAKE HUGE ECONOMIC SPEECH In A City Ruined By Decades Of Dem Corruption…Oh The Irony!,solo Linear SVM,-0.1693,0.9953,0.2559
+strong,42,36820,Fake News,Government News,NORWEGIAN GOVERNMENT RETURNS 5 Children To Family After Removing Them From Home For “Christian Radicalism And Indoctrination”,solo DistilBERT,0.3851,0.2735,0.2138
+strong,42,33744,Fake News,politics,YOU WON’T BELIEVE THIS! CALIFORNIA GOVERNOR’S Desperate Move To Help Elect Hillary,solo Linear SVM,-0.1507,0.9845,0.1852
+strong,42,35387,Fake News,politics,OBAMA’S OPEN BORDERS Crisis Just Got Real…WHO Warns Of “EXPLOSIVE SPREAD” Of Dangerous Virus [VIDEO],solo Linear SVM,-0.0904,0.9946,0.5586
+strong,42,9865,True News,politicsNews,Obamas donated less to charities in 2015 as income slipped,solo Linear SVM,0.3324,0.0331,0.2003
+strong,42,36472,Fake News,politics,FOOT-SOLDIERS IN OBAMA’S WAR AGAINST COPS ARRESTED: Plan To Use Rocket Launcher Thwarted,solo Linear SVM,-0.1418,0.9949,0.2379
+strong,42,38322,Fake News,US_News,Philosopher Slavoj Žižek: ‘The American Left Lacks Authenticity’,solo DistilBERT,0.9023,0.0494,0.1794

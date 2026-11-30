@@ -1,0 +1,144 @@
+,occorrenze,categorie assegnate
+Donald Trump,14370,PERSON 52% / ORG 48% / WORK_OF_ART 0%
+White House,1644,ORG 90% / FAC 10%
+Twitter,592,PERSON 89% / PRODUCT 11% / ORG 0%
+Sanders,268,PERSON 51% / ORG 48% / WORK_OF_ART 1%
+Obamacare,259,ORG 67% / NORP 29% / PERSON 2%
+Tillerson,258,PERSON 65% / ORG 34% / GPE 1%
+Rohingya,213,NORP 67% / ORG 29% / PRODUCT 4%
+Brexit,210,PERSON 66% / GPE 27% / ORG 7%
+Rubio,171,PERSON 84% / FAC 9% / ORG 5%
+Erdogan,135,PERSON 76% / GPE 24% / ORG 1%
+Islam,129,ORG 66% / NORP 31% / GPE 3%
+Hariri,119,PERSON 81% / ORG 17% / GPE 3%
+Youtube,116,ORG 72% / PRODUCT 23% / GPE 5%
+Mueller,114,PERSON 66% / ORG 34%
+Kushner,99,ORG 69% / PERSON 30% / NORP 1%
+Breitbart,97,PERSON 74% / GPE 15% / ORG 10%
+Bannon,95,PERSON 46% / FAC 39% / LOC 8%
+Rakhine,93,PERSON 70% / ORG 28% / NORP 1%
+Moore,90,PERSON 77% / PRODUCT 10% / ORG 8%
+Sean Hannity,79,PERSON 72% / ORG 28%
+Mattis,78,NORP 86% / GPE 6% / PERSON 4%
+Politico,74,PERSON 59% / ORG 36% / GPE 4%
+Trump Tower,72,FAC 82% / PERSON 18%
+Hill,71,ORG 63% / PERSON 37%
+Kasich,70,GPE 87% / PERSON 13%
+Benghazi,64,GPE 80% / ORG 17% / NORP 3%
+Sessions,62,PERSON 63% / NORP 23% / ORG 15%
+Houthis,62,PERSON 89% / NORP 11%
+Manafort,61,PERSON 74% / ORG 26%
+Getty Images,60,ORG 87% / PERSON 13%
+Raqqa,59,GPE 86% / ORG 8% / LOC 3%
+Crimea,58,ORG 71% / GPE 29%
+Warren,57,PERSON 82% / ORG 11% / GPE 7%
+Obama S,55,GPE 65% / PERSON 29% / FAC 5%
+Garland,54,GPE 65% / PERSON 19% / ORG 17%
+Wikileaks,54,ORG 85% / GPE 11% / PRODUCT 4%
+Romney,50,PERSON 86% / ORG 8% / PRODUCT 6%
+Labour,49,ORG 86% / PERSON 14%
+Cooper,49,PERSON 67% / ORG 29% / FAC 4%
+Hammonds,48,ORG 88% / GPE 8% / EVENT 4%
+Trump S,48,PERSON 60% / ORG 27% / PRODUCT 10%
+Palin,47,GPE 87% / PERSON 13%
+Havana,46,GPE 89% / PERSON 11%
+Maduro,46,PERSON 54% / ORG 46%
+Nunes,45,GPE 64% / NORP 20% / ORG 13%
+Realdonaldtrump,44,ORG 89% / PERSON 11%
+Charlottesville,43,GPE 88% / ORG 7% / LOC 2%
+Mnangagwa,42,ORG 74% / PERSON 26%
+Puigdemont,41,ORG 73% / PERSON 15% / PRODUCT 7%
+South Sudan,41,LOC 54% / GPE 46%
+Snyder,41,PERSON 88% / ORG 12%
+Smith,41,PERSON 76% / ORG 24%
+Us Constitution,41,LAW 73% / ORG 15% / EVENT 12%
+Sharif,40,PERSON 68% / ORG 20% / GPE 8%
+Ukrainian,40,NORP 68% / GPE 32%
+Mccabe,40,PERSON 60% / ORG 40%
+Schulz,39,PERSON 90% / GPE 10%
+Megyn Kelly,37,PERSON 89% / ORG 8% / WORK_OF_ART 3%
+Afd,37,ORG 51% / PERSON 49%
+Lavrov,36,ORG 56% / PERSON 44%
+Scott,36,ORG 69% / PERSON 31%
+Bali,36,GPE 81% / PERSON 19%
+Haley,35,PERSON 54% / ORG 46%
+Irma,35,GPE 54% / PERSON 40% / ORG 3%
+Conyers,35,PERSON 60% / ORG 37% / WORK_OF_ART 3%
+Green Party,34,ORG 88% / GPE 12%
+Transpacific Partnership,33,LAW 48% / ORG 45% / FAC 3%
+Daily Caller,33,PERSON 61% / ORG 39%
+Uae,33,ORG 67% / GPE 33%
+Capitol,32,FAC 62% / ORG 38%
+Nikki Haley,32,ORG 75% / PERSON 25%
+Jordan,32,GPE 69% / PERSON 31%
+Black Lives Matter,31,ORG 61% / WORK_OF_ART 39%
+Al Shabaab,31,PERSON 71% / ORG 29%
+Caribbean,31,LOC 87% / NORP 13%
+Scarborough,30,PERSON 57% / ORG 30% / GPE 10%
+Mosques,30,FAC 77% / PERSON 13% / ORG 10%
+Sanaa,30,PERSON 87% / GPE 13%
+Scaramucci,30,PRODUCT 60% / ORG 37% / PERSON 3%
+Idlib,29,GPE 86% / ORG 14%
+Boko Haram,29,PERSON 86% / ORG 10% / FAC 3%
+Mcauliffe,28,PERSON 61% / LOC 25% / ORG 11%
+Ossoff,28,ORG 79% / PERSON 21%
+Odinga,28,PERSON 57% / GPE 39% / ORG 4%
+Sharpton,28,PERSON 61% / ORG 39%
+Clayton,28,PERSON 82% / ORG 18%
+Bharara,27,PERSON 78% / ORG 22%
+Huma Abedin,27,PERSON 89% / ORG 11%
+Kkk,27,ORG 89% / GPE 7% / WORK_OF_ART 4%
+Niger,26,GPE 46% / PERSON 46% / ORG 4%
+S,26,PERSON 88% / PRODUCT 12%
+Matthews,26,PERSON 88% / GPE 4% / NORP 4%
+Barzani,25,PERSON 60% / LOC 24% / ORG 12%
+Arpaio,25,PERSON 72% / ORG 28%
+Wang,25,ORG 88% / PERSON 12%
+Pompeo,25,PERSON 52% / GPE 32% / ORG 16%
+Gianforte,25,PERSON 52% / ORG 36% / GPE 8%
+Mar,25,PERSON 88% / ORG 8% / GPE 4%
+Pierson,25,ORG 64% / PERSON 36%
+Kem Sokha,25,ORG 56% / PERSON 44%
+Turnbull,24,PERSON 88% / ORG 12%
+Rauner,24,ORG 88% / NORP 12%
+Rt,24,GPE 67% / ORG 17% / PERSON 12%
+Rajoy,24,PERSON 83% / ORG 17%
+Instagram,24,ORG 79% / PERSON 17% / NORP 4%
+Ginsburg,24,PERSON 83% / GPE 17%
+Congressional,24,NORP 88% / ORG 12%
+Kiev,24,PERSON 58% / GPE 25% / ORG 8%
+Potus,24,ORG 83% / PERSON 17%
+Manchester,24,GPE 75% / ORG 8% / PERSON 8%
+Ku Klux Klan,24,ORG 62% / PERSON 38%
+Nigeria,24,GPE 88% / PERSON 12%
+Grace,23,PERSON 52% / ORG 48%
+Duke,23,ORG 52% / PERSON 43% / GPE 4%
+Sandberg,23,PERSON 87% / GPE 9% / ORG 4%
+Lauer,23,ORG 74% / PERSON 17% / FAC 9%
+Mali,23,PERSON 52% / GPE 48%
+Social Democrats,23,NORP 74% / ORG 26%
+Murphy,22,PERSON 73% / ORG 27%
+Harare,22,GPE 59% / ORG 41%
+Wikimedia,21,ORG 67% / GPE 33%
+Bloomberg,21,ORG 43% / GPE 38% / PERSON 19%
+Acosta,21,ORG 81% / PERSON 19%
+Yellen,21,PERSON 62% / ORG 38%
+Museveni,21,NORP 67% / ORG 14% / PERSON 14%
+Maga,21,PERSON 71% / ORG 29%
+Burns,21,GPE 57% / PERSON 33% / NORP 10%
+Daily Beast,21,ORG 48% / WORK_OF_ART 48% / FAC 5%
+Obama Administration,21,ORG 86% / FAC 14%
+Raw Story,21,ORG 67% / PERSON 33%
+Papua New Guinea,21,GPE 71% / PERSON 24% / ORG 5%
+North Koreans,21,NORP 81% / LOC 19%
+Ailes,20,GPE 40% / ORG 30% / NORP 20%
+Abedin,20,ORG 60% / PERSON 40%
+H1B,20,GPE 85% / ORG 10% / NORP 5%
+Make America Great Again,20,FAC 65% / WORK_OF_ART 30% / ORG 5%
+Daesh,20,GPE 65% / ORG 30% / PERSON 5%
+Crooked Hillary,20,PERSON 70% / ORG 20% / WORK_OF_ART 10%
+Page,20,ORG 65% / PERSON 35%
+Rakhine State,20,PERSON 85% / GPE 15%
+Odebrecht,20,PERSON 70% / ORG 25% / GPE 5%
+Shapiro,20,ORG 75% / PERSON 25%
+Veselnitskaya,20,PERSON 85% / GPE 10% / ORG 5%

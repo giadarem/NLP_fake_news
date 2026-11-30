@@ -1,0 +1,3 @@
+Versione fonte,Seed,Articoli di test,Errori Linear SVM,Errori DistilBERT,Sbagliati da entrambi,Corretti solo da DistilBERT,Corretti solo da Linear SVM,p-value McNemar,Diff. F1 (BERT - SVM),IC 95% basso,IC 95% alto
+base,42,400,4,0,0,4,0,0.125,0.01117,0.00265,0.02312
+strong,42,400,6,3,0,6,3,0.50781,0.00836,-0.00813,0.0247

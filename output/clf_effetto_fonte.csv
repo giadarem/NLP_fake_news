@@ -1,0 +1,6 @@
+,Accuracy,Accuracy,Precision,Precision,Recall,Recall,F1,F1,MCC,MCC,ROC_AUC,ROC_AUC
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+Representation,,,,,,,,,,,,
+Con fonte (raw),0.99684,0.00035,0.99765,0.00104,0.99536,0.00074,0.9965,0.00039,0.99363,0.00071,0.99982,7e-05
+Fonte rimossa (base),0.99263,0.00081,0.99391,0.00131,0.98975,0.00285,0.99182,0.00092,0.98512,0.00164,0.99943,0.00012
+Fonte rimossa (estesa),0.99144,0.00073,0.99225,0.00124,0.98877,0.00267,0.9905,0.00083,0.98272,0.00148,0.99925,0.00017

@@ -1,0 +1,5 @@
+,entity_count,entity_count,entity_count,density_per_100_words,density_per_100_words,density_per_100_words,different_types,different_types,different_types,n_words,n_words,n_words
+,mean,median,std,mean,median,std,mean,median,std,mean,median,std
+class,,,,,,,,,,,,
+True News,47.54,41.0,34.57,13.03,12.65,3.68,7.22,7.0,1.96,386.41,362.0,275.46
+Fake News,39.96,35.0,31.41,9.73,9.49,3.71,6.93,7.0,2.28,417.36,378.0,288.18

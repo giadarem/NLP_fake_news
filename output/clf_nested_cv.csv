@@ -1,0 +1,11 @@
+Modello,Fold,F1 default,F1 ottimizzato,Parametri scelti
+Linear SVM,1,0.9866814650388457,0.9872008903728436,"{'clf__C': 10, 'tfidf__max_features': 20000}"
+Linear SVM,2,0.9866369710467706,0.9905607995558023,"{'clf__C': 10, 'tfidf__max_features': 20000}"
+Linear SVM,3,0.9844271412680756,0.987750556792873,"{'clf__C': 10, 'tfidf__max_features': 20000}"
+Linear SVM,4,0.9844617092119867,0.9844617092119867,"{'clf__C': 10, 'tfidf__max_features': 20000}"
+Linear SVM,5,0.9877913429522752,0.9911111111111112,"{'clf__C': 10, 'tfidf__max_features': 20000}"
+Logistic Regression,1,0.9810479375696767,0.9894268224819143,"{'clf__C': 100, 'tfidf__max_features': 20000}"
+Logistic Regression,2,0.9804578447794529,0.9894503053858967,"{'clf__C': 100, 'tfidf__max_features': 20000}"
+Logistic Regression,3,0.9781512605042016,0.9838619922092376,"{'clf__C': 100, 'tfidf__max_features': 5000}"
+Logistic Regression,4,0.9742441209406495,0.983370288248337,"{'clf__C': 100, 'tfidf__max_features': 5000}"
+Logistic Regression,5,0.9793871866295265,0.9894503053858967,"{'clf__C': 100, 'tfidf__max_features': 20000}"

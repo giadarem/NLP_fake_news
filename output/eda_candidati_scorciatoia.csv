@@ -1,0 +1,197 @@
+N-gram,True,Fake,Totale,Quota dominante,Classe dominante
+reuters,21378,308,21686,0.987,True
+image,288,8989,9277,0.9661,Fake
+featured,95,8109,8204,0.9873,Fake
+featured image,1,7673,7674,0.9999,Fake
+washington reuters,6673,3,6676,0.9996,True
+com,174,4956,5130,0.9629,Fake
+images,196,4231,4427,0.9517,Fake
+getty,1,4054,4055,0.9997,Fake
+getty images,0,3942,3942,1.0,Fake
+twitter com,0,3612,3612,1.0,Fake
+pic,2,3498,3500,0.9994,Fake
+pic twitter,0,3470,3470,1.0,Fake
+pic twitter com,0,3460,3460,1.0,Fake
+https,0,3214,3214,1.0,Fake
+told reuters,2743,57,2800,0.9814,True
+gop,75,2602,2677,0.9694,Fake
+reuters president,2388,7,2395,0.9973,True
+screen,63,1677,1740,0.9604,Fake
+youtube,55,1640,1695,0.9645,Fake
+reuters president donald,1562,2,1564,0.9988,True
+washington reuters president,1531,0,1531,1.0,True
+wire,60,1438,1498,0.9563,Fake
+screen capture,0,1318,1318,1.0,Fake
+century wire,0,1236,1236,1.0,Fake
+21st century wire,0,1232,1232,1.0,Fake
+rep,51,1167,1218,0.9543,Fake
+literally,53,1130,1183,0.9511,Fake
+21wire,0,1069,1069,1.0,Fake
+beijing,998,48,1046,0.958,True
+screenshot,3,1002,1005,0.9967,Fake
+foreign ministry,921,42,963,0.9601,True
+image video,0,936,936,1.0,Fake
+news 21st,0,921,921,1.0,Fake
+news 21st century,0,921,921,1.0,Fake
+york reuters,845,0,845,1.0,True
+new york reuters,845,0,845,1.0,True
+mainstream media,20,804,824,0.9735,Fake
+reuters republican,817,0,817,1.0,True
+member 21wire,0,799,799,1.0,Fake
+21wire tv,0,791,791,1.0,Fake
+nov election,765,17,782,0.9801,True
+member 21wire tv,0,773,773,1.0,Fake
+video screen,2,768,770,0.9972,Fake
+featured image video,0,757,757,1.0,Fake
+london reuters,739,0,739,1.0,True
+disgusting,23,715,738,0.9659,Fake
+century wire says,0,733,733,1.0,Fake
+wire says,0,733,733,1.0,Fake
+video screen capture,0,727,727,1.0,Fake
+image video screen,0,695,695,1.0,Fake
+ministry said,664,8,672,0.9891,True
+parliamentary,634,29,663,0.96,True
+moscow reuters,648,0,648,1.0,True
+km,615,23,638,0.967,True
+dc,25,606,631,0.9567,Fake
+funny,25,599,624,0.9562,Fake
+image screenshot,0,616,616,1.0,Fake
+minister theresa,583,25,608,0.9624,True
+https www,0,607,607,1.0,Fake
+prime minister theresa,580,25,605,0.9622,True
+2019,575,25,600,0.9619,True
+featured image screenshot,0,597,597,1.0,Fake
+filessupport,0,594,594,1.0,Fake
+screengrab,1,564,565,0.9981,Fake
+flickr,0,564,564,1.0,Fake
+daily mail,10,550,560,0.9805,Fake
+gonna,21,529,550,0.9583,Fake
+democratic president barack,549,1,550,0.9983,True
+ass,11,536,547,0.978,Fake
+respond request,518,26,544,0.9562,True
+watch video,1,539,540,0.998,Fake
+youtube com,1,536,537,0.998,Fake
+com watch,0,536,536,1.0,Fake
+www youtube com,0,534,534,1.0,Fake
+https www youtube,0,534,534,1.0,Fake
+www youtube,0,534,534,1.0,Fake
+youtube com watch,0,532,532,1.0,Fake
+image screen,0,530,530,1.0,Fake
+washington reuters republican,526,0,526,1.0,True
+berlin reuters,523,0,523,1.0,True
+respond request comment,495,24,519,0.9576,True
+cops,8,510,518,0.9831,Fake
+subscribe,2,516,518,0.9958,Fake
+image screen capture,0,517,517,1.0,Fake
+ankara,497,17,514,0.9697,True
+explains,19,494,513,0.9595,Fake
+opinion polls,485,22,507,0.9603,True
+immediately respond,476,27,503,0.9508,True
+did immediately respond,476,23,499,0.9578,True
+2017the,0,498,498,1.0,Fake
+caller,10,486,496,0.9779,Fake
+subscribe member 21wire,0,489,489,1.0,Fake
+subscribe member,0,489,489,1.0,Fake
+entire story,0,476,476,1.0,Fake
+supposedly,19,456,475,0.9563,Fake
+told news conference,468,7,475,0.9865,True
+21wire subscribe,0,471,471,1.0,Fake
+21wire subscribe member,0,471,471,1.0,Fake
+emmanuel macron,447,22,469,0.957,True
+beijing reuters,467,0,467,1.0,True
+somodevilla,0,466,466,1.0,Fake
+chip somodevilla,0,465,465,1.0,Fake
+video youtube,1,464,465,0.9976,Fake
+damn,12,447,459,0.9714,Fake
+reuters united,450,0,450,1.0,True
+insane,16,433,449,0.9611,Fake
+pathetic,13,435,448,0.9683,Fake
+reuters senate,446,0,446,1.0,True
+black people,19,425,444,0.9533,Fake
+democrat party,19,421,440,0.9529,Fake
+pundit,6,430,436,0.9849,Fake
+shi,422,14,436,0.9706,True
+daily caller,3,432,435,0.9924,Fake
+beirut,414,16,430,0.966,True
+hilarious,3,427,430,0.9924,Fake
+cop,10,419,429,0.9745,Fake
+somodevilla getty,0,428,428,1.0,Fake
+chip somodevilla getty,0,427,427,1.0,Fake
+myanmar,420,3,423,0.9935,True
+somodevilla getty images,0,422,422,1.0,Fake
+white people,15,405,420,0.961,Fake
+ite,411,8,419,0.9826,True
+rant,9,409,418,0.9764,Fake
+featured image screen,0,416,416,1.0,Fake
+bizarre,17,398,415,0.9553,Fake
+shi ite,409,6,415,0.9868,True
+washington reuters senate,413,0,413,1.0,True
+tayyip,396,17,413,0.9623,True
+president emmanuel,396,15,411,0.9666,True
+president emmanuel macron,396,14,410,0.9688,True
+tayyip erdogan,396,12,408,0.9731,True
+youtu,0,398,398,1.0,Fake
+shit,3,393,396,0.9917,Fake
+racists,9,387,396,0.9751,Fake
+image screengrab,0,394,394,1.0,Fake
+islamic state militants,370,13,383,0.9689,True
+state militants,370,13,383,0.9689,True
+https youtu,0,382,382,1.0,Fake
+reuters president barack,378,0,378,1.0,True
+image flickr,0,377,377,1.0,Fake
+seen reuters,375,2,377,0.9952,True
+ipsos,356,20,376,0.9513,True
+nov presidential,367,6,373,0.9853,True
+rohingya,366,2,368,0.995,True
+finance minister,360,7,367,0.9826,True
+beirut reuters,367,0,367,1.0,True
+seoul,349,17,366,0.9575,True
+brussels reuters,365,0,365,1.0,True
+featured image flickr,0,362,362,1.0,Fake
+minister said,339,18,357,0.9538,True
+nov presidential election,351,6,357,0.9846,True
+president tayyip,356,0,356,1.0,True
+president tayyip erdogan,356,0,356,1.0,True
+alex wong,0,356,356,1.0,Fake
+reuters ipsos,342,11,353,0.9715,True
+sap,337,16,353,0.9585,True
+rs,344,8,352,0.9792,True
+featured image screengrab,0,349,349,1.0,Fake
+image chip,0,346,346,1.0,Fake
+image chip somodevilla,0,345,345,1.0,Fake
+hannity,14,331,345,0.9557,Fake
+gmt,335,9,344,0.9761,True
+filessupport 21wire,0,342,342,1.0,Fake
+reuters house,339,0,339,1.0,True
+washington dc,15,324,339,0.9517,Fake
+reveals,15,323,338,0.9516,Fake
+featured image chip,0,333,333,1.0,Fake
+senate republican,317,16,333,0.956,True
+illegal aliens,3,330,333,0.9901,Fake
+wong getty,0,333,333,1.0,Fake
+reuters republican presidential,332,0,332,1.0,True
+alex wong getty,0,332,332,1.0,Fake
+hates,15,316,331,0.9505,Fake
+news briefing,319,11,330,0.9695,True
+reuters democratic,330,0,330,1.0,True
+foreign ministry said,325,5,330,0.9862,True
+filessupport 21wire subscribe,0,328,328,1.0,Fake
+wong getty images,0,327,327,1.0,Fake
+republican representative,315,10,325,0.9719,True
+city reuters,321,2,323,0.9943,True
+gateway pundit,0,323,323,1.0,Fake
+reuters united states,321,0,321,1.0,True
+ny,3,317,320,0.9897,Fake
+catalonia,311,8,319,0.9771,True
+paris reuters,318,0,318,1.0,True
+idiot,8,306,314,0.9721,Fake
+office jan,306,7,313,0.9796,True
+immediately respond request,299,14,313,0.959,True
+image getty,0,310,310,1.0,Fake
+office jan 20,301,7,308,0.9792,True
+awesome,7,300,307,0.9751,Fake
+ministry spokesman,293,14,307,0.9582,True
+european commission,293,12,305,0.964,True
+reuters president elect,301,1,302,0.997,True
+french president emmanuel,291,10,301,0.9696,True
+washington reuters house,301,0,301,1.0,True

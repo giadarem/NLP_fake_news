@@ -1,0 +1,4 @@
+Rappresentazione,Accuracy,Balanced accuracy,F1 macro,MCC,Recall True,Recall Fake
+Con fonte (raw),0.97706,0.98422,0.96102,0.92452,0.97342,0.99502
+Fonte rimossa (base),0.91555,0.94493,0.87232,0.77003,0.90059,0.98927
+Fonte rimossa (estesa),0.92194,0.94878,0.88064,0.78351,0.90829,0.98927

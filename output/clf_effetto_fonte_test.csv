@@ -1,0 +1,4 @@
+Confronto,Diff. media F1,t corretto,p-value
+Con fonte (raw) - Fonte rimossa (base),0.004682,6.497739,0.002894
+Con fonte (raw) - Fonte rimossa (estesa),0.005999,9.754372,0.000619
+Fonte rimossa (base) - Fonte rimossa (estesa),0.001317,3.782999,0.019386

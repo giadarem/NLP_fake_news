@@ -1,0 +1,15 @@
+variabile,mediana True,mediana Fake,media True,media Fake,Cliff's delta (Fake vs True),p-value (Mann-Whitney),|delta|
+titolo: quota di lettere maiuscole,0.061224,0.329268,0.067057,0.364424,0.992798,0.0,0.992798
+titolo: parole TUTTE MAIUSCOLE (quota),0.0,0.166667,0.017554,0.214356,0.757853,0.0,0.757853
+testo: virgolette tipografiche “ ” (ogni 1000 parole),0.0,0.0,12.386687,0.0,-0.463952,0.0,0.463952
+testo: punti interrogativi (ogni 1000 parole),0.0,0.0,0.187079,6.210391,0.445453,0.0,0.445453
+testo: punti esclamativi (ogni 1000 parole),0.0,0.0,0.210646,3.878868,0.288183,0.0,0.288183
+testo: menzioni @ (ogni 1000 parole),0.0,0.0,0.179153,3.2062,0.253015,0.0,0.253015
+testo: URL (ogni 1000 parole),0.0,0.0,0.00501,7.529058,0.145086,0.0,0.145086
+titolo: punti esclamativi,0.0,0.0,0.000887,0.153571,0.138511,0.0,0.138511
+testo: hashtag (ogni 1000 parole),0.0,0.0,0.065006,1.182655,0.122002,0.0,0.122002
+titolo: punti interrogativi,0.0,0.0,0.006584,0.074102,0.063585,0.0,0.063585
+"testo: virgolette dritte "" (ogni 1000 parole)",0.0,0.0,0.031532,0.460498,0.046627,0.0,0.046627
+testo: parole TUTTE MAIUSCOLE (ogni 100 parole),0.869565,0.772201,1.180085,1.981439,-0.042144,0.0,0.042144
+testo: cifre (quota dei caratteri),0.004376,0.004348,0.005753,0.007356,0.035823,0.0,0.035823
+testo: quota di lettere maiuscole,0.047433,0.04648,0.051962,0.058886,-0.022614,3.8e-05,0.022614

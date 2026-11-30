@@ -1,0 +1,4 @@
+Model,Fit_time_medio_s,Fit_time_totale_s
+ComplementNB,0.018,0.091
+Logistic Regression,0.184,0.921
+Linear SVM,0.402,2.01

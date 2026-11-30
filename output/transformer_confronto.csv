@@ -1,0 +1,5 @@
+Versione fonte,Modello,Accuracy,Precision,Recall,F1,MCC,ROC_AUC,Tempo addestramento (s),Predizione ogni 1000 articoli (s)
+base,TF-IDF + Linear SVM,0.99,0.9944,0.9833,0.9888,0.9798,0.9995,1.371,0.255
+base,DistilBERT,1.0,1.0,1.0,1.0,1.0,1.0,1580.764,113.0216
+strong,TF-IDF + Linear SVM,0.985,0.9888,0.9778,0.9832,0.9697,0.9991,1.076,0.2525
+strong,DistilBERT,0.9925,1.0,0.9833,0.9916,0.9849,0.9999,1615.4171,110.6264
